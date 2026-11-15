@@ -68,6 +68,6 @@ Images: drop originals in `blog/images/src/` (gitignored) and run `npm run build
 ## Contact
 
 - Email: keithtyser@gmail.com
-- X: [@keithtyser](https://twitter.com/keithtyser)
+- X: [@chiefkeitht](https://x.com/chiefkeitht)
 - LinkedIn: [keithtyser](https://linkedin.com/in/keithtyser)
 - GitHub: [@keithtyser](https://github.com/keithtyser)

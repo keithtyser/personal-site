@@ -262,4 +262,4 @@ The combination of rigorous hyperparameter tuning, basketball-specific feature e
 
 ---
 
-*Want to dive deeper into the technical details? Check out the [hoops-elo repository](https://github.com/keithtyser/hoops-elo) or reach out on [Twitter](https://twitter.com/keithtyser) to discuss sports analytics and machine learning!* 
+*Want to dive deeper into the technical details? Check out the [hoops-elo repository](https://github.com/keithtyser/hoops-elo) or reach out on [Twitter](https://x.com/chiefkeitht) to discuss sports analytics and machine learning!* 

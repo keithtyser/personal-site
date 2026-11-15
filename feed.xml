@@ -880,7 +880,7 @@ torchrun --nnodes=2 --nproc-per-node=1 ...
 <h2 id="what-s-next"><a class="anchor" href="#what-s-next" aria-label="Link to section: What's next">#</a>What&#39;s next</h2>
 <p>The Sparks are the always-on, low-power layer. The heavy layer is in progress: a Threadripper PRO 9965WX workstation with 2x RTX PRO 6000 Blackwell Max-Q cards (96 GB GDDR7 each). The Sparks prototype and serve; the workstation will take over the big fine-tunes. Details on that build when the parts stop being on backorder.</p>
 <p>If you are considering a Spark cluster: buy it for post-training, evals, MoE inference, and the CUDA ecosystem in a small quiet box. Do not buy it expecting dense-frontier-model chat speeds. It is a lab, not a dragster.</p>
-<p>Questions? <a href="https://twitter.com/keithtyser" target="_blank" rel="noopener noreferrer">@keithtyser</a>.</p>
+<p>Questions? <a href="https://x.com/chiefkeitht" target="_blank" rel="noopener noreferrer">@chiefkeitht</a>.</p>
 ]]></content:encoded>
     </item>
     <item>
@@ -2583,7 +2583,7 @@ best_params = optimize_parameters(
 <p>The combination of rigorous hyperparameter tuning, basketball-specific feature engineering, and strategic high-confidence predictions proved to be a winning formula. While I didn&#39;t quite crack the top 5, the Bronze Medal validates the approach and sets up an exciting foundation for future competitions.</p>
 <p><strong>Next year, I&#39;m coming for that gold.</strong> 🏆</p>
 <hr>
-<p><em>Want to dive deeper into the technical details? Check out the <a href="https://github.com/keithtyser/hoops-elo" target="_blank" rel="noopener noreferrer">hoops-elo repository</a> or reach out on <a href="https://twitter.com/keithtyser" target="_blank" rel="noopener noreferrer">Twitter</a> to discuss sports analytics and machine learning!</em></p>
+<p><em>Want to dive deeper into the technical details? Check out the <a href="https://github.com/keithtyser/hoops-elo" target="_blank" rel="noopener noreferrer">hoops-elo repository</a> or reach out on <a href="https://x.com/chiefkeitht" target="_blank" rel="noopener noreferrer">Twitter</a> to discuss sports analytics and machine learning!</em></p>
 ]]></content:encoded>
     </item>
   </channel>

@@ -111,4 +111,4 @@ The Sparks are the always-on, low-power layer. The heavy layer is in progress: a
 
 If you are considering a Spark cluster: buy it for post-training, evals, MoE inference, and the CUDA ecosystem in a small quiet box. Do not buy it expecting dense-frontier-model chat speeds. It is a lab, not a dragster.
 
-Questions? [@keithtyser](https://twitter.com/keithtyser).
+Questions? [@chiefkeitht](https://x.com/chiefkeitht).

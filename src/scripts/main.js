@@ -498,7 +498,7 @@ function initPalette() {
     { title: 'Toggle theme', hint: 'action', action: 'theme' },
     { title: 'GitHub', hint: 'social', href: 'https://github.com/keithtyser', external: true },
     { title: 'LinkedIn', hint: 'social', href: 'https://linkedin.com/in/keithtyser/', external: true },
-    { title: 'X (Twitter)', hint: 'social', href: 'https://twitter.com/keithtyser', external: true },
+    { title: 'X (Twitter)', hint: 'social', href: 'https://x.com/chiefkeitht', external: true },
     { title: 'Google Scholar', hint: 'social', href: 'https://scholar.google.com/citations?user=LyyIWSYAAAAJ', external: true },
     { title: 'Kaggle', hint: 'social', href: 'https://www.kaggle.com/keithtyser', external: true },
     { title: 'Email Keith', hint: 'social', href: 'mailto:keithtyser@gmail.com' },
