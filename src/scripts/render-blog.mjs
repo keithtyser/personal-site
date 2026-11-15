@@ -11,6 +11,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const projectRoot = path.resolve(__dirname, '..', '..');
 const blogDir = path.join(projectRoot, 'blog');
+const publications = JSON.parse(await fs.readFile(path.join(projectRoot, 'src/data/publications.json'), 'utf8'));
 
 const SITE_URL = 'https://keithtyser.com';
 const SITE_TITLE = 'Keith Tyser';
@@ -95,7 +96,7 @@ marked.use(markedHighlight({
 }));
 marked.setOptions({ gfm: true, breaks: false });
 
-function renderMarkdown(body, tocEntries) {
+function renderMarkdown(body, tocEntries, { headingLinks = true } = {}) {
   let html = marked.parse(body);
 
   // Inject ids on h2/h3, prepend a permalink anchor, and collect TOC
@@ -108,7 +109,7 @@ function renderMarkdown(body, tocEntries) {
     slugCounts.set(base, seen + 1);
     const slug = seen === 0 ? base : `${base}-${seen + 1}`;
     tocEntries.push({ depth: d, slug, text: rawText });
-    const anchor = `<a class="anchor" href="#${slug}" aria-label="Link to section: ${escapeHtml(rawText)}">#</a>`;
+    const anchor = headingLinks ? `<a class="anchor" href="#${slug}" aria-label="Link to section: ${escapeHtml(rawText)}">#</a>` : '';
     return `<h${depth} id="${slug}">${anchor}${inner}</h${depth}>`;
   });
 
@@ -245,8 +246,9 @@ function renderArticleDoc({
   minutes,
   postNav,
   headExtra,
+  showcase = false,
 }) {
-  const shellClass = hasToc ? 'article-shell article-with-toc' : 'article-shell';
+  const shellClass = showcase ? 'article-shell kaggle-shell' : hasToc ? 'article-shell article-with-toc' : 'article-shell';
   const layoutOpen = hasToc ? '<div class="article-layout">' : '';
   const layoutClose = hasToc ? '</div>' : '';
   const ogImageUrl = ogImage || `${SITE_URL}/og-image.png`;
@@ -263,7 +265,9 @@ function renderArticleDoc({
 ${dateBlock}
       </header>`;
 
-  const articleMain = hasToc
+  const articleMain = showcase
+    ? `<article class="kaggle-page">${content}</article>`
+    : hasToc
     ? `${layoutOpen}
       <article>
 ${header}
@@ -418,6 +422,7 @@ function renderPostPage({ title, description, dateDisplay, dateISO, slug, hasToc
 
 function renderStaticPage({ title, description, slug, updatedDisplay, updatedISO, hasToc, content, tocMarkup }) {
   return renderArticleDoc({
+    showcase: slug === 'kaggle',
     title,
     description,
     canonical: `${SITE_URL}/${slug}.html`,
@@ -442,22 +447,39 @@ function renderStaticPage({ title, description, slug, updatedDisplay, updatedISO
 /* Blog index template                                                */
 /* ------------------------------------------------------------------ */
 
+function getWritingEntries(posts, postPrefix = '') {
+  return [
+    ...posts.map((p) => ({ ...p, year: Number(p.dateISO.slice(0, 4)), sortDate: p.dateISO,
+      href: `${postPrefix}${p.slug}.html`, kind: 'Post' })),
+    ...publications.map((p) => ({ ...p, description: p.venue,
+      sortDate: p.date || `${p.year}-00-00`, dateISO: p.date || '',
+      dateDisplay: p.date ? formatDate(new Date(p.date)) : String(p.year),
+      kind: p.venue.includes('write-up') ? 'Solution write-up' : 'Paper' })),
+  ].sort((a, b) => b.sortDate.localeCompare(a.sortDate));
+}
+
 function renderIndexPage(posts) {
-  const entries = posts
-    .map(
-      (p) => `        <a href="${escapeHtml(p.slug)}.html" class="blog-index-entry">
+  const writing = getWritingEntries(posts);
+  const years = [...new Set(writing.map((p) => p.year))];
+  const entries = years.map((year) => {
+    const items = writing.filter((p) => p.year === year).map((p) => `
+        <a href="${escapeHtml(p.href)}" class="blog-index-entry">
           <span class="blog-index-main">
+            <span class="blog-index-kind">${p.kind}</span>
             <span class="blog-index-title">${escapeHtml(p.title)}</span>${p.description ? `
             <span class="blog-index-desc">${escapeHtml(p.description)}</span>` : ''}
           </span>
           <span class="blog-index-meta">
-            <time class="blog-index-date" datetime="${p.dateISO}">${p.dateDisplay}</time>
+            ${p.dateISO ? `<time class="blog-index-date" datetime="${p.dateISO}">${p.dateDisplay}</time>` : `<span class="blog-index-date">${p.year}</span>`}${p.minutes ? `
             <span class="blog-index-readtime">${p.minutes} min</span>
-            <span class="blog-index-views" data-views-path="/blog/${escapeHtml(p.slug)}.html" hidden></span>
+            <span class="blog-index-views" data-views-path="/blog/${escapeHtml(p.slug)}.html" hidden></span>` : ''}
           </span>
-        </a>`,
-    )
-    .join('\n');
+        </a>`).join('\n');
+    return `      <section aria-labelledby="year-${year}">
+        <h2 id="year-${year}" class="writing-year">${year}</h2>
+${items}
+      </section>`;
+  }).join('\n\n');
 
   return `<!DOCTYPE html>
 <html lang="en">
@@ -503,17 +525,23 @@ ${SPECULATION}
     <main id="main" class="space-y-14">
       <section>
         <h1 class="page-title mb-3">Writing</h1>
-        <p class="text-[15px] muted leading-relaxed mb-5">
-          ${escapeHtml(SITE_DESCRIPTION)} <a href="${SITE_URL}/feed.xml" class="underline decoration-dotted underline-offset-4">Subscribe via RSS</a> or get new posts by email:
-        </p>
+        <p class="text-[15px] muted leading-relaxed">Posts, papers, and competition write-ups on machine learning.</p>
+        <nav class="flex flex-wrap gap-4 mt-5 text-[13px] muted" aria-label="Writing links">
+          <a href="#subscribe" class="underline decoration-dotted underline-offset-4">Subscribe by email</a>
+          <a href="${SITE_URL}/feed.xml" class="underline decoration-dotted underline-offset-4">RSS</a>
+          <a href="/kaggle.html" class="underline decoration-dotted underline-offset-4">Kaggle results</a>
+        </nav>
+      </section>
+
+${entries}
+
+      <section id="subscribe" aria-labelledby="subscribe-heading">
+        <h2 id="subscribe-heading" class="writing-year">Get new posts by email</h2>
         <form action="https://buttondown.com/api/emails/embed-subscribe/keithtyser" method="post" target="popupwindow" class="subscribe" onsubmit="window.open('https://buttondown.com/keithtyser', 'popupwindow')">
           <input type="email" name="email" class="subscribe-input" placeholder="you@example.com" aria-label="Email address" required>
           <button type="submit" class="subscribe-btn">subscribe</button>
         </form>
-      </section>
-
-      <section>
-${entries}
+        <p class="mt-5 text-[12px] muted">Entries with only a publication year follow dated entries from that year.</p>
       </section>
     </main>
 
@@ -598,7 +626,6 @@ ${postLines}
 
 ## Pages
 - [Landing](${SITE_URL}/)
-- [Recently shipped](${SITE_URL}/shipped.html)
 - [Archive (past projects)](${SITE_URL}/archive.html)
 - [Writing (blog index)](${SITE_URL}/blog/)
 - [For the AIs](${SITE_URL}/ai.html)
@@ -620,7 +647,6 @@ function renderSitemap({ posts, pagesMeta }) {
 
   const urls = [
     { loc: `${SITE_URL}/`, lastmod: today, priority: '1.0' },
-    { loc: `${SITE_URL}/shipped.html`, lastmod: today, priority: '0.7' },
     { loc: `${SITE_URL}/archive.html`, lastmod: today, priority: '0.6' },
     { loc: `${SITE_URL}/blog/`, lastmod: posts[0]?.dateISO || today, priority: '0.9' },
   ];
@@ -674,10 +700,10 @@ async function updateLandingRecentPosts(posts) {
     console.warn('[render-blog] Skipping landing update. Markers not found.');
     return;
   }
-  const top3 = posts.slice(0, 3);
-  const injected = top3
+  const recentWriting = getWritingEntries(posts, 'blog/').slice(0, 4);
+  const injected = recentWriting
     .map(
-      (p) => `          <a href="blog/${escapeHtml(p.slug)}.html" class="writing-entry">
+      (p) => `          <a href="${escapeHtml(p.href)}" class="writing-entry">
             <span class="writing-title">${escapeHtml(p.title)}</span>
             <time class="writing-date" datetime="${p.dateISO}">${p.dateDisplay}</time>
           </a>`,
@@ -722,7 +748,8 @@ async function renderStaticPages() {
     const hasToc = Boolean(data.toc);
 
     const tocEntries = [];
-    const html = renderMarkdown(body.trim(), tocEntries);
+    // Showcase cards already link their headings; nested permalinks break those links.
+    const html = renderMarkdown(body.trim(), tocEntries, { headingLinks: slug !== 'kaggle' });
     const tocMarkup = hasToc ? buildToc(tocEntries) : '';
 
     const pageHtml = renderStaticPage({
@@ -835,7 +862,6 @@ function renderPaletteData({ posts, pagesMeta }) {
   const pages = [
     { title: 'Home', href: '/' },
     { title: 'Writing', href: '/blog/' },
-    { title: 'Recently shipped', href: '/shipped.html' },
     { title: 'Archive', href: '/archive.html' },
     ...pagesMeta
       .filter((p) => !p.unlisted)

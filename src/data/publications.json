@@ -1,0 +1,60 @@
+[
+  {
+    "title": "Programming a Coding Agent's Weights by Hand",
+    "date": "2026-11-12",
+    "year": 2026,
+    "venue": "Gemma 4 Developer Agent · Kaggle paper",
+    "href": "https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/draft-writeup#3554232"
+  },
+  {
+    "title": "Abundant Tokens, General Tools: Unlocking Small-Model Reasoning on ARC-AGI-3",
+    "date": "2026-11-09",
+    "year": 2026,
+    "venue": "ARC Prize · Kaggle paper",
+    "href": "https://www.kaggle.com/competitions/arc-prize-2026-paper-track/writeups/new-writeup-1794166748883"
+  },
+  {
+    "title": "Stuffing the Turducken",
+    "date": "2026-11-09",
+    "year": 2026,
+    "venue": "ARC-AGI-3 · Competition write-up",
+    "href": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/writeups/public-lb-5th-stuffing-the-turducken"
+  },
+  {
+    "title": "A Hierarchical U-Net Stack with Seed Averaging",
+    "date": "2026-08-06",
+    "year": 2026,
+    "venue": "ROGII · Competition write-up",
+    "href": "https://www.kaggle.com/competitions/rogii-wellbore-geology-prediction/writeups/14th-place-a-hierarchical-u-net-stack-with-seed-a"
+  },
+  {
+    "title": "AI-Driven Review Systems: Evaluating LLMs in Scalable and Bias-Aware Academic Reviews",
+    "year": 2024,
+    "venue": "arXiv preprint",
+    "href": "https://arxiv.org/abs/2408.10365"
+  },
+  {
+    "title": "OpenReviewer: Mitigating Challenges in LLM Reviewing",
+    "year": 2024,
+    "venue": "OpenReview submission",
+    "href": "https://openreview.net/pdf?id=gqmELEp3lZ"
+  },
+  {
+    "title": "Exploring the MIT mathematics and EECS curriculum using large language models",
+    "year": 2023,
+    "venue": "arXiv preprint",
+    "href": "https://arxiv.org/abs/2306.08997"
+  },
+  {
+    "title": "From Human Days to Machine Seconds: Automatically Answering and Generating Machine Learning Final Exams",
+    "year": 2023,
+    "venue": "KDD 2023",
+    "href": "https://doi.org/10.1145/3580305.3599827"
+  },
+  {
+    "title": "Human evaluation of text-to-image models on a multi-task benchmark",
+    "year": 2022,
+    "venue": "arXiv preprint",
+    "href": "https://arxiv.org/abs/2211.12112"
+  }
+]

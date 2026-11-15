@@ -1,0 +1,67 @@
+---
+title: Kaggle · Competitive machine learning
+description: Kaggle Competitions Master. Rank 330 of 224,241, with a best rank of 291, ten competition medals, and public notebooks with 400+ forks and 300+ upvotes.
+updated: 2026-11-15
+toc: false
+---
+
+<header class="kg-intro">
+  <h1>Competitive machine learning</h1>
+  <p class="kg-subtitle">Kaggle · <span class="kg-highlight">Competitions Master</span></p>
+  <p>I build models and agents for Kaggle competitions, where teams compete on prediction, reasoning, and game-playing tasks.</p>
+  <div class="kg-profile-links"><a href="https://www.kaggle.com/keithtyser">Kaggle profile ↗</a><a href="https://www.kaggle.com/keithtyser/code">Public notebooks ↗</a></div>
+</header>
+
+<section class="kg-section" aria-labelledby="record-heading">
+  <h2 id="record-heading">Record</h2>
+  <dl class="kg-record">
+    <div><dt>Competition rank</dt><dd><strong>330</strong> / 224,241 <span class="kg-rank-note">Top 0.15%</span></dd></div>
+    <div><dt>Highest rank</dt><dd><strong>291</strong></dd></div>
+    <div><dt>Medals</dt><dd><span class="kg-gold">1 gold</span> · <span class="kg-silver">3 silver</span> · <span class="kg-bronze">6 bronze</span></dd></div>
+  </dl>
+  <p class="kg-asof">Rank as of <time datetime="2026-11-15">November 15, 2026</time>. <a href="https://www.kaggle.com/keithtyser">See the latest on Kaggle.</a></p>
+  <p class="kg-community">My public notebooks have <strong>400+ forks</strong> and <strong>300+ upvotes</strong>. I share code and methods that other competitors can use and build on.</p>
+</section>
+
+<section class="kg-section" aria-labelledby="results-heading">
+  <h2 id="results-heading">Competition results</h2>
+  <p class="kg-section-note">Final results from competitions where I earned a medal.</p>
+  <table class="kg-results">
+    <caption class="kg-sr-only">Ten competition medals and final ranks</caption>
+    <thead><tr><th scope="col">Competition</th><th scope="col">Finish</th><th scope="col">Medal</th></tr></thead>
+    <tbody>
+      <tr class="kg-gold-result"><th scope="row"><a href="/blog/my-first-kaggle-gold-rogii-2026.html">ROGII Wellbore Geology Prediction</a><small>Solo · top 0.23%</small></th><td>14 <span>/ 6,125</span></td><td class="kg-gold">Gold</td></tr>
+      <tr><th scope="row"><a href="/blog/my-first-kaggle-silver-neurogolf-2026.html">NeuroGolf 2026</a><small>Solo</small></th><td>91 <span>/ 2,963</span></td><td class="kg-silver">Silver</td></tr>
+      <tr><th scope="row"><a href="/blog/three-simulation-competitions-three-ppo-mistakes.html">Pokémon TCG AI Battle</a><small>Solo</small></th><td>210 <span>/ 6,807</span></td><td class="kg-silver">Silver</td></tr>
+      <tr><th scope="row"><a href="/blog/three-simulation-competitions-three-ppo-mistakes.html">Kaggriculture</a><small>Team · QQ Farming</small></th><td>302 <span>/ 10,148</span></td><td class="kg-silver">Silver</td></tr>
+      <tr><th scope="row"><a href="https://www.kaggle.com/competitions/nfl-big-data-bowl-2026-prediction/leaderboard">NFL Big Data Bowl 2026</a></th><td>99 <span>/ 1,899</span></td><td class="kg-bronze">Bronze</td></tr>
+      <tr><th scope="row">ARC Prize 2024</th><td>122 <span>/ 1,427</span></td><td class="kg-bronze">Bronze</td></tr>
+      <tr><th scope="row">AMP Parkinson's Disease Progression Prediction</th><td>152 <span>/ 1,805</span></td><td class="kg-bronze">Bronze</td></tr>
+      <tr><th scope="row"><a href="/blog/march-mania-ml-competition-bronze-medal.html">March Machine Learning Mania 2025</a></th><td>166 <span>/ 1,727</span></td><td class="kg-bronze">Bronze</td></tr>
+      <tr><th scope="row"><a href="/blog/three-simulation-competitions-three-ppo-mistakes.html">Orbit Wars</a></th><td>348 <span>/ 4,729</span></td><td class="kg-bronze">Bronze</td></tr>
+      <tr><th scope="row">BirdCLEF+ 2026</th><td>349 <span>/ 4,094</span></td><td class="kg-bronze">Bronze</td></tr>
+    </tbody>
+  </table>
+  <aside class="kg-pending" aria-labelledby="pending-heading">
+    <h3 id="pending-heading">Pending final results</h3>
+    <p>ARC Prize 2026 · Team finishes on the public leaderboards.</p>
+    <dl><div><dt>ARC-AGI-3</dt><dd>5th <span>/ 5,070</span></dd></div><div><dt>ARC-AGI-2</dt><dd>32nd <span>/ 3,626</span></dd></div></dl>
+    <p class="kg-pending-note">Provisional ranks; excluded from the medal totals above. Private results are due December 4, 2026.</p>
+  </aside>
+</section>
+
+<section class="kg-section" aria-labelledby="papers-heading">
+  <h2 id="papers-heading">Papers &amp; write-ups</h2>
+  <a class="kg-writing" href="https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/draft-writeup#3554232"><h3>Programming a Coding Agent's Weights by Hand</h3><p>Gemma 4 · Weight-space programming for a coding agent. With Son Pham, Mark Barney, and Jack Cole.</p><span>Paper · <time datetime="2026-11-12">Nov 12, 2026</time> ↗</span></a>
+  <a class="kg-writing" href="https://www.kaggle.com/competitions/arc-prize-2026-paper-track/writeups/new-writeup-1794166748883"><h3>Abundant Tokens, General Tools: Unlocking Small-Model Reasoning on ARC-AGI-3</h3><p>ARC Prize · Our team's paper on small-model reasoning with tools and larger token budgets.</p><span>Paper · <time datetime="2026-11-09">Nov 9, 2026</time> ↗</span></a>
+  <a class="kg-writing" href="https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/writeups/public-lb-5th-stuffing-the-turducken"><h3>Stuffing the Turducken</h3><p>ARC-AGI-3 · Our team's public solution write-up. Final competition results are pending.</p><span>Solution write-up · <time datetime="2026-11-09">Nov 9, 2026</time> ↗</span></a>
+  <a class="kg-writing" href="https://www.kaggle.com/competitions/rogii-wellbore-geology-prediction/writeups/14th-place-a-hierarchical-u-net-stack-with-seed-a"><h3>A Hierarchical U-Net Stack with Seed Averaging</h3><p>ROGII · The model stack behind my solo gold-medal solution.</p><span>Solution write-up · <time datetime="2026-08-06">Aug 6, 2026</time> ↗</span></a>
+</section>
+
+<section class="kg-section" aria-labelledby="notes-heading">
+  <h2 id="notes-heading">Notes from competing</h2>
+  <a class="kg-writing" href="/blog/three-simulation-competitions-three-ppo-mistakes.html"><h3>Three Simulation Competitions and Three PPO Mistakes</h3><p>Training decisions, failed runs, and lessons from behavioral cloning and PPO.</p></a>
+  <a class="kg-writing" href="/blog/my-first-kaggle-gold-rogii-2026.html"><h3>My First Kaggle Gold</h3><p>The experiments and decisions behind the ROGII result.</p></a>
+  <p class="kg-more"><a href="/blog/">All writing →</a></p>
+</section>
+<p class="kg-asof kg-updated">Record and notebook totals updated November 15, 2026.</p>

@@ -579,7 +579,7 @@ function initPalette() {
       return true;
     }
     if (cmd === 'ls') {
-      cmdCtx.print('home/  writing/  shipped/  archive/  now/  tech-stack/  ai/');
+      cmdCtx.print('home/  writing/  archive/  now/  tech-stack/  ai/');
       input.value = '';
       render();
       return true;
@@ -812,7 +812,7 @@ function buildTerminal() {
 
   function rootEntries() {
     const pages = siteData.pages.filter((p) => p.src).map((p) => `${slugOf(p)}.md`);
-    return ['blog/', 'home', 'shipped', 'archive', ...pages];
+    return ['blog/', 'home', 'archive', ...pages];
   }
 
   function blogEntries() {
