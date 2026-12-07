@@ -1,7 +1,7 @@
 ---
 title: Now
 description: What I'm working on right now, plus a log of what came before.
-updated: 2026-11-03
+updated: 2026-12-07
 toc: false
 ---
 
@@ -9,31 +9,37 @@ What I'm working on this month. Inspired by Derek Sivers' [/now page](https://no
 
 ## Working on
 
-Just finished [ARC-AGI-2](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2) and [ARC-AGI-3](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3), which consumed the last month of my life. On the public leaderboards my team is sitting **5 / 5,070** in ARC-AGI-3, in the gold range, and **32 / 3,626** in ARC-AGI-2, in the silver range. The private leaderboard comes out December 4, so for now I'm hoping to hold onto both medals. Our ARC-AGI-3 writeup, paper and video are in [ARC Prize 2026: ARC-AGI-2 and ARC-AGI-3](/blog/arc-prize-2026-arc-agi-2-and-arc-agi-3.html).
+The private leaderboards for [ARC-AGI-2](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2) and [ARC-AGI-3](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3) came out, and we got **gold in both**. Team Turducken finished **11 / 4,923** in ARC-AGI-3, and my ARC-AGI-2 team finished **16 / 3,543** after jumping 16 spots on the private leaderboard. That puts me at 3 gold, 3 silver, and 6 bronze, and rank **184 / 229,052**. Our ARC-AGI-3 writeup, paper and video are in [ARC Prize 2026: ARC-AGI-2 and ARC-AGI-3](/blog/arc-prize-2026-arc-agi-2-and-arc-agi-3.html).
 
-I now have a solid group of people to team up with, so I can take on more competitions at once. These two are up first.
+The [Gemma 4 Developer Agent](https://www.kaggle.com/competitions/gemma-4-developer-agent) competition ended too. I did average, but I learned a lot, and I submitted [Programming a Coding Agent's Weights by Hand](https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/draft-writeup#3554232) to the paper track. The [1st place solution](https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/by-yurnero-alehandreus-conor) was super interesting.
 
-### [Gemma 4 Developer Agent](https://www.kaggle.com/competitions/gemma-4-developer-agent)
-
-I'll probably give RL another shot here, and I'll probably fail again.
+Now I'm focused on two competitions.
 
 ### [Enveda CASMI 2026](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra)
 
-Identifying molecules from their mass spectra. Whatever that means.
+Identifying molecules from their mass spectra. About a week to go.
+
+### [Halo competition](https://whitecircle.com/halo/competition)
+
+The largest post-training competition ever, run by White Circle. I'm still trying to get better at post-training, and this is another chance to do that.
 
 ## Planned
 
-### [Name That LLM](https://www.kaggle.com/competitions/name-that-llm) and [Verifiable Quantum Circuit Compilation](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation)
+### [Name That LLM](https://www.kaggle.com/competitions/name-that-llm), [Generalist Gaming Agent](https://www.kaggle.com/competitions/generalist-gaming-agent), and [Santa 2026](https://www.kaggle.com/competitions/santa-2026)
 
-Entered both, the second one from Google Quantum AI. I'll probably compete in both after Gemma and CASMI.
+These are next, after CASMI and Halo. I'm currently 5th in Generalist Gaming Agent, and a lot of the ARC-AGI-3 work translates well to it, so I'm looking forward to fully focusing on it when the time comes.
 
 ## Thinking about
 
-How I was able to delete half of the experts from Qwen Flash Next and still keep almost the same performance. Were half of them useless? I never thought that was possible, but it really shows how much of the weights you can get rid of, especially for specialized use cases.
+How many competitions I can really run at once. Thank god for agents, because they make it possible to manage several, but it's still difficult. I think 2 is the max you can fully focus on at once. Tokens and compute are the constraint.
 
 ## Log
 
 Past snapshots of this page, newest first.
+
+### Dec 7, 2026
+
+The **ARC-AGI-2** and **ARC-AGI-3** private leaderboards came out, and we got **gold in both**: **11 / 4,923** in ARC-AGI-3 with Team Turducken, and **16 / 3,543** in ARC-AGI-2, up 16 places from the public leaderboard. That puts me at 3 gold, 3 silver, and 6 bronze, rank **184 / 229,052**. Writeup, paper and video: [ARC Prize 2026: ARC-AGI-2 and ARC-AGI-3](/blog/arc-prize-2026-arc-agi-2-and-arc-agi-3.html). **Gemma 4 Developer Agent** ended with an average result and a paper-track submission. Before this update I was waiting on the ARC private leaderboards (5th in ARC-AGI-3 and 32nd in ARC-AGI-2 on the public ones), starting Gemma 4 Developer Agent and Enveda CASMI, with Name That LLM and Verifiable Quantum Circuit Compilation planned, and thinking about how half of Flash Next's experts could be deleted with almost no loss.
 
 ### Nov 3, 2026
 
