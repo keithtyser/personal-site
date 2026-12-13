@@ -1,16 +1,14 @@
 ---
 title: "ARC Prize 2026: ARC-AGI-2 and ARC-AGI-3"
-description: "On the public leaderboards, my teams were 5th of 5,070 in ARC-AGI-3 and 32nd of 3,626 in ARC-AGI-2. This post gives our ARC-AGI-3 writeup, paper and video, and a short summary of ARC-AGI-2."
+description: "My teams won gold medals in both ARC Prize 2026 competitions: 11th of 4,923 in ARC-AGI-3 and 16th of 3,543 in ARC-AGI-2. This post gives our writeups, paper and video."
 date: 2026-11-10
 toc: false
 ---
 
-ARC Prize 2026 closed on November 2. I was in both of its Kaggle competitions, on two different teams. These are our results on the public leaderboards:
+ARC Prize 2026 closed on November 2. I was in both of its Kaggle competitions, on two different teams. Both teams won a gold medal. These are our final results on the private leaderboards:
 
-- [ARC-AGI-3](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3): Team Turducken was **5th of 5,070**, with a score of **56.02**.
-- [ARC-AGI-2](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2): この遥かなる旅路に祝福を ("A Blessing on This Long Journey") was **32nd of 3,626**, with a score of **70.14**.
-
-Kaggle will publish the private leaderboards on December 4.
+- [ARC-AGI-3](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3): Team Turducken was **11th of 4,923**. On the public leaderboard, we were 5th with a score of 56.02.
+- [ARC-AGI-2](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2): この遥かなる旅路に祝福を ("Blessings Upon This Far Journey") was **16th of 3,543**, with a private score of **80.00**. On the public leaderboard, we were 32nd.
 
 ## ARC-AGI-3 with Team Turducken
 
@@ -45,7 +43,9 @@ Most of our score increase was a result of more speed. Throughput for a full run
 
 ## ARC-AGI-2
 
-My ARC-AGI-2 team had four members: NT, ngyzly, Slow∞Loop and me. Our team name means "a blessing on this long journey". We chose it because of the infrastructure problems at Kaggle in the final weeks of the competition.
+My ARC-AGI-2 team had four members: NT, ngyzly, Slow∞Loop and me. Our team name means "blessings upon this far journey". We chose it because of the infrastructure problems at Kaggle in the final weeks of the competition.
+
+[16th Place Gold: Python Synthesis, 3× Faster 4× L4 Serving & the Deadline Queue](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2/writeups/16th-place-python-synthesis-geometric-tta-and-3-f) is our solution writeup on Kaggle. It describes our solver, our serving work on the four L4 GPUs, our submission history and the tests that gave unexpected results.
 
 Kaggle ran ARC-AGI-2 submissions on instances with four L4 GPUs, and the queue for these instances was very long. Kaggle took more than 24 hours to score a submission, and sometimes 48 hours. Because of this long feedback loop, it was difficult to do experiments. I do not want to make excuses, but many competitors reported unstable runs and large, sudden changes in their scores at this time.
 
@@ -62,6 +62,8 @@ Our first Flash Next submission, on October 5, had a score of 42.64. At the end 
 - We removed approximately half of the experts. On average, each layer kept 257 of its 512 experts.
 
 The other increases were a result of harness changes and of how we divided the token budget between the attempts.
+
+The long queue had one good effect. Our gold medal came from a submission with a public score of only 69.72. Its private score was 80.00. On the last day, we sent one more submission, but it finished after the deadline because of the queue. If it had finished in time, Kaggle would have selected it in place of the 69.72 submission, and we would not have won the gold medal.
 
 ## Thanks
 
