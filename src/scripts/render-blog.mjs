@@ -526,6 +526,7 @@ ${SPECULATION}
       <section>
         <h1 class="page-title mb-3">Writing</h1>
         <p class="text-[15px] muted leading-relaxed">Posts, papers, and competition write-ups on machine learning.</p>
+        <p class="text-[15px] leading-relaxed mt-4">I want to write more. AI agents are now involved in most of my work, and they've gotten so good that a lot of it is a black box to me. I don't work in an IDE reviewing every line of code anymore. That can cut down how much thinking I do and how well I understand how things actually work. Writing is the only thing I've found that makes me understand everything I'm doing, so I'm going to do a lot more of it.</p>
         <nav class="flex flex-wrap gap-4 mt-5 text-[13px] muted" aria-label="Writing links">
           <a href="#subscribe" class="underline decoration-dotted underline-offset-4">Subscribe by email</a>
           <a href="${SITE_URL}/feed.xml" class="underline decoration-dotted underline-offset-4">RSS</a>
