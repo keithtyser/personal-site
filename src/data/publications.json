@@ -1,5 +1,12 @@
 [
   {
+    "title": "4th Place: Gated Multi-Modal Ranking & Bidirectional Reranking",
+    "date": "2026-12-15",
+    "year": 2026,
+    "venue": "CASMI 2026 · Competition write-up",
+    "href": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/writeups/casmi-2026-4th-place-solution"
+  },
+  {
     "title": "Python Synthesis, 3× Faster 4× L4 Serving & the Deadline Queue",
     "date": "2026-12-10",
     "year": 2026,

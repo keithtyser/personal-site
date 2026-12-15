@@ -1,7 +1,7 @@
 ---
 title: Kaggle · Competitive machine learning
 description: Kaggle Competitions Master. Rank 184 of 229,052, with a best rank of 183, twelve competition medals including three golds, and public notebooks with 400+ forks and 300+ upvotes.
-updated: 2026-12-07
+updated: 2026-12-15
 toc: false
 ---
 
@@ -48,6 +48,7 @@ toc: false
 
 <section class="kg-section" aria-labelledby="papers-heading">
   <h2 id="papers-heading">Papers &amp; write-ups</h2>
+  <a class="kg-writing" href="https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/writeups/casmi-2026-4th-place-solution"><h3>4th Place: Gated Multi-Modal Ranking &amp; Bidirectional Reranking</h3><p>CASMI 2026 · Our team's solution write-up for 4th place of 7,425 and a $7,000 prize, pending Kaggle's results verification. With NT, Slow∞Loop, Russell Kirk, and Cho Royou.</p><span>Solution write-up · <time datetime="2026-12-15">Dec 15, 2026</time> ↗</span></a>
   <a class="kg-writing" href="https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2/writeups/16th-place-python-synthesis-geometric-tta-and-3-f"><h3>Python Synthesis, 3× Faster 4× L4 Serving &amp; the Deadline Queue</h3><p>ARC-AGI-2 · Our team's solution write-up for a 16th-place gold medal. With NT, Cho Royou, and Slow∞Loop.</p><span>Solution write-up · <time datetime="2026-12-10">Dec 10, 2026</time> ↗</span></a>
   <a class="kg-writing" href="https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/draft-writeup#3554232"><h3>Programming a Coding Agent's Weights by Hand</h3><p>Gemma 4 · Weight-space programming for a coding agent. With Son Pham, Mark Barney, and Jack Cole.</p><span>Paper · <time datetime="2026-11-12">Nov 12, 2026</time> ↗</span></a>
   <a class="kg-writing" href="https://www.kaggle.com/competitions/arc-prize-2026-paper-track/writeups/new-writeup-1794166748883"><h3>Abundant Tokens, General Tools: Unlocking Small-Model Reasoning on ARC-AGI-3</h3><p>ARC Prize · Our team's paper on small-model reasoning with tools and larger token budgets.</p><span>Paper · <time datetime="2026-11-09">Nov 9, 2026</time> ↗</span></a>

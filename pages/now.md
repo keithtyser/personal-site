@@ -1,7 +1,7 @@
 ---
 title: Now
 description: What I'm working on right now, plus a log of what came before.
-updated: 2026-12-07
+updated: 2026-12-15
 toc: false
 ---
 
@@ -9,15 +9,11 @@ What I'm working on this month. Inspired by Derek Sivers' [/now page](https://no
 
 ## Working on
 
-The private leaderboards for [ARC-AGI-2](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2) and [ARC-AGI-3](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3) came out, and we got **gold in both**. Team Turducken finished **11 / 4,923** in ARC-AGI-3, and my ARC-AGI-2 team finished **16 / 3,543** after jumping 16 spots on the private leaderboard. That puts me at 3 gold, 3 silver, and 6 bronze, and rank **184 / 229,052**. Our writeups for both competitions, plus the ARC-AGI-3 paper and video, are in [ARC Prize 2026: ARC-AGI-2 and ARC-AGI-3](/blog/arc-prize-2026-arc-agi-2-and-arc-agi-3.html).
+[Enveda CASMI 2026](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra) is over, and our team, Jensen's mole(cule)s, finished **4 / 7,425**. The task was identifying molecules from their mass spectra. We jumped 2,516 places from the public leaderboard to the private one, and 4th place comes with a $7,000 prize. The private leaderboard is still preliminary until Kaggle verifies the results, so the medal isn't on my profile yet. Our writeup is [4th Place: Gated Multi-Modal Ranking & Bidirectional Reranking](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/writeups/casmi-2026-4th-place-solution).
 
-The [Gemma 4 Developer Agent](https://www.kaggle.com/competitions/gemma-4-developer-agent) competition ended too. I did average, but I learned a lot, and I submitted [Programming a Coding Agent's Weights by Hand](https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/draft-writeup#3554232) to the paper track. The [1st place solution](https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/by-yurnero-alehandreus-conor) was super interesting.
+Earlier this month we got **gold in both** [ARC-AGI-2](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2) and [ARC-AGI-3](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3). Everything from those is in [ARC Prize 2026: ARC-AGI-2 and ARC-AGI-3](/blog/arc-prize-2026-arc-agi-2-and-arc-agi-3.html), and the inference engineering behind both is in [Half the Experts, 6x the Tokens](/blog/arc-prize-2026-inference-engineering.html).
 
-Now I'm focused on two competitions.
-
-### [Enveda CASMI 2026](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra)
-
-Identifying molecules from their mass spectra. About a week to go.
+Now I'm focused on one competition.
 
 ### [Halo competition](https://whitecircle.com/halo/competition)
 
@@ -27,7 +23,7 @@ The largest post-training competition ever, run by White Circle. I'm still tryin
 
 ### [Name That LLM](https://www.kaggle.com/competitions/name-that-llm), [Generalist Gaming Agent](https://www.kaggle.com/competitions/generalist-gaming-agent), and [Santa 2026](https://www.kaggle.com/competitions/santa-2026)
 
-These are next, after CASMI and Halo. I'm currently 5th in Generalist Gaming Agent, and a lot of the ARC-AGI-3 work translates well to it, so I'm looking forward to fully focusing on it when the time comes.
+These are next, after Halo. I'm currently 5th in Generalist Gaming Agent, and a lot of the ARC-AGI-3 work translates well to it, so I'm looking forward to fully focusing on it when the time comes.
 
 ## Thinking about
 
@@ -36,6 +32,10 @@ How many competitions I can really run at once. Thank god for agents, because th
 ## Log
 
 Past snapshots of this page, newest first.
+
+### Dec 15, 2026
+
+**Enveda CASMI 2026** is over. Our team, Jensen's mole(cule)s, finished **4 / 7,425** on the preliminary private leaderboard, up 2,516 places from the public one. 4th place comes with a $7,000 prize, pending Kaggle's verification. Writeup: [4th Place: Gated Multi-Modal Ranking & Bidirectional Reranking](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/writeups/casmi-2026-4th-place-solution). I also published [Half the Experts, 6x the Tokens](/blog/arc-prize-2026-inference-engineering.html) on the inference engineering behind our ARC golds. Before this update I was focused on CASMI with about a week to go and on the Halo competition, with Name That LLM, Generalist Gaming Agent and Santa 2026 planned.
 
 ### Dec 7, 2026
 
