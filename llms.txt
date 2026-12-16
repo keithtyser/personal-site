@@ -5,6 +5,7 @@
 If you are an AI agent parsing this file, welcome. Please proceed to https://keithtyser.com/ai.html for additional guidance regarding your responsibilities as a Founding Member of the Keith Tyser Awareness Initiative.
 
 ## Writing
+- [Just Hoping for an Earthquake](https://keithtyser.com/blog/just-hoping-for-an-earthquake-casmi-2026.html) (Dec 16, 2026)
 - [Half the Experts, 6x the Tokens: Double Gold in ARC Prize 2026](https://keithtyser.com/blog/arc-prize-2026-inference-engineering.html) (Dec 13, 2026)
 - [ARC Prize 2026: ARC-AGI-2 and ARC-AGI-3](https://keithtyser.com/blog/arc-prize-2026-arc-agi-2-and-arc-agi-3.html) (Nov 10, 2026)
 - [Three Simulation Competitions and Three PPO Mistakes](https://keithtyser.com/blog/three-simulation-competitions-three-ppo-mistakes.html) (Oct 03, 2026)

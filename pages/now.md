@@ -1,7 +1,7 @@
 ---
 title: Now
 description: What I'm working on right now, plus a log of what came before.
-updated: 2026-12-15
+updated: 2026-12-16
 toc: false
 ---
 
@@ -9,21 +9,19 @@ What I'm working on this month. Inspired by Derek Sivers' [/now page](https://no
 
 ## Working on
 
-[Enveda CASMI 2026](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra) is over, and our team, Jensen's mole(cule)s, finished **4 / 7,425**. The task was identifying molecules from their mass spectra. We jumped 2,516 places from the public leaderboard to the private one, and 4th place comes with a $7,000 prize. The private leaderboard is still preliminary until Kaggle verifies the results, so the medal isn't on my profile yet. Our writeup is [4th Place: Gated Multi-Modal Ranking & Bidirectional Reranking](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/writeups/casmi-2026-4th-place-solution).
+[Enveda CASMI 2026](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra) is official. Kaggle finalized the results, and our team, Jensen's mole(cule)s, finished **4 / 7,275** for a **gold medal** and a $7,000 prize. We jumped 2,439 places from the public leaderboard to the private one. It's my fourth gold, one away from Grandmaster, and it moved me to rank **91 / 231,440**, my first time in the top 100. Our writeup is [4th Place: Gated Multi-Modal Ranking & Bidirectional Reranking](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/writeups/casmi-2026-4th-place-solution).
 
-Earlier this month we got **gold in both** [ARC-AGI-2](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2) and [ARC-AGI-3](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3). Everything from those is in [ARC Prize 2026: ARC-AGI-2 and ARC-AGI-3](/blog/arc-prize-2026-arc-agi-2-and-arc-agi-3.html), and the inference engineering behind both is in [Half the Experts, 6x the Tokens](/blog/arc-prize-2026-inference-engineering.html).
+The [Halo competition](https://whitecircle.com/halo/competition) is over too. Son Pham and I post-trained Inkling-2-Mini to solve tabular prediction tasks in plain Python. Our submission is in, and the results aren't out yet. Everything we released is in [Post-Training Inkling-2-Mini to Complete Tabular Prediction Tasks in Plain Python](https://huggingface.co/spaces/keithtyser/halo-inkling-ml-scientist).
 
-Now I'm focused on one competition.
+Now I'm focused on two Kaggle competitions.
 
-### [Halo competition](https://whitecircle.com/halo/competition)
+### [Name That LLM](https://www.kaggle.com/competitions/name-that-llm)
 
-The largest post-training competition ever, run by White Circle. I'm still trying to get better at post-training, and this is another chance to do that.
+Identify the model behind a piece of text. I'm currently 31st of 9,944.
 
-## Planned
+### [Generalist Gaming Agent](https://www.kaggle.com/competitions/generalist-gaming-agent)
 
-### [Name That LLM](https://www.kaggle.com/competitions/name-that-llm), [Generalist Gaming Agent](https://www.kaggle.com/competitions/generalist-gaming-agent), and [Santa 2026](https://www.kaggle.com/competitions/santa-2026)
-
-These are next, after Halo. I'm currently 5th in Generalist Gaming Agent, and a lot of the ARC-AGI-3 work translates well to it, so I'm looking forward to fully focusing on it when the time comes.
+Build an agent that can play games it has never seen. I'm currently 7th of 2,863, and a lot of the ARC-AGI-3 work translates well to it.
 
 ## Thinking about
 
@@ -32,6 +30,10 @@ How many competitions I can really run at once. Thank god for agents, because th
 ## Log
 
 Past snapshots of this page, newest first.
+
+### Dec 16, 2026
+
+Kaggle finalized **Enveda CASMI 2026**: **4 / 7,275**, a **gold medal** and a $7,000 prize. That puts me at 4 gold, 3 silver, and 6 bronze, rank **91 / 231,440**. The **Halo competition** is over, and we're waiting on results. Research release: [Post-Training Inkling-2-Mini to Complete Tabular Prediction Tasks in Plain Python](https://huggingface.co/spaces/keithtyser/halo-inkling-ml-scientist). Before this update the CASMI results were still preliminary and I was focused on Halo, with Name That LLM, Generalist Gaming Agent and Santa 2026 planned.
 
 ### Dec 15, 2026
 
