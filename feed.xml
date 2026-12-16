@@ -5,7 +5,7 @@
     <link>https://keithtyser.com/blog/</link>
     <description>AI/ML, data science, and whatever else seems worth writing down.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 21:13:33 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:24:07 GMT</lastBuildDate>
     <atom:link href="https://keithtyser.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Just Hoping for an Earthquake</title>
@@ -90,12 +90,12 @@
 <figure>
   <picture>
     <source media="(max-width: 640px)" srcset="/blog/images/casmi-public-vs-private-mobile.svg">
-    <img src="/blog/images/casmi-public-vs-private.svg" alt="Scatter plot of public score against private score for 113 of our CASMI 2026 submissions. Our clean pipeline, 81 green dots, sits just under the dashed line where private equals public, with a median drop of 0.04. Submissions built on public notebooks, 23 amber dots, sit far below it, with a median drop of 0.12. The unmodified public notebook scored 0.509 public and 0.362 private. Our final pick scored 0.526 public and 0.465 private and placed 4th." loading="lazy">
+    <img src="/blog/images/casmi-public-vs-private.svg" alt="Scatter plot of public score against private score for 113 of our CASMI 2026 submissions. Our clean pipeline, 81 green dots, sits just under the dashed line where private equals public, with a median drop of 0.04. Submissions built on public notebooks, 23 amber dots, sit far below it, with a median drop of 0.12. A diamond marks the public notebook with 410 copies at the end of the competition, which we never submitted. It scored 0.532 public and 0.370 private. Our final pick scored 0.526 public and 0.465 private and placed 4th." loading="lazy">
   </picture>
-  <figcaption>Each dot is one submission from our team. The median submission built on a public notebook lost 0.12 from its public score. The median clean pipeline submission lost 0.04.</figcaption>
+  <figcaption>Each dot is one submission from our team. The diamond is the public notebook with 410 copies, from the end of the competition. We never submitted it. The median submission built on a public notebook lost 0.12 from its public score. The median clean pipeline submission lost 0.04.</figcaption>
 </figure>
 
-<p>The unmodified public notebook scored 0.509 on the public leaderboard and 0.362 on the private one. Our version of it, at 0.515, scored 0.366. In that same week, the clean pipeline scored in the low 0.40s publicly, and some of those submissions scored 0.40 privately. On the private leaderboard, we were already ahead.</p>
+<p>The unmodified public notebook scored 0.509 on the public leaderboard and 0.362 on the private one. Our version of it, at 0.515, scored 0.366. In that same week, the clean pipeline scored in the low 0.40s publicly, and some of those submissions scored 0.40 privately. On the private leaderboard, we were already ahead. By the close, the notebook with 410 copies scored 0.532 publicly and 0.370 privately. That&#39;s below all six of our final candidates.</p>
 <h2 id="the-last-day"><a class="anchor" href="#the-last-day" aria-label="Link to section: The last day">#</a>The last day</h2>
 <p>Each of our submissions took eight to ten hours to score. We needed every score before we picked our final two, so our last five submissions went in early on the last day.</p>
 <p>These are six of our candidates for the final two. B is from the day before. E and F are high-risk submissions. They shift the ranking toward the generator&#39;s candidates, and we tuned them on a simulated test of new molecules.</p>
@@ -191,7 +191,7 @@
   <figcaption>Each dot is one of the 24 gold teams, placed at its rank on the public leaderboard. The zones are the public medal zones.</figcaption>
 </figure>
 
-<p>Public notebook scores fell too. The notebook with 410 copies scored 0.532 on the public leaderboard and 0.370 on the private one. Of the 1,677 teams at exactly 0.531 or 0.532, 3 won gold.</p>
+<p>Public notebook scores fell too. Of the 1,677 teams at exactly 0.531 or 0.532, 3 won gold.</p>
 <h2 id="what-the-private-scores-showed"><a class="anchor" href="#what-the-private-scores-showed" aria-label="Link to section: What the private scores showed">#</a>What the private scores showed</h2>
 <p>E was a bad pick. Our replay set had only 23 new molecules, which is too few to judge a change. So we simulated more of them. We took known molecules and removed the score that the database search gave each right answer. We also kept only the molecules where the generator had already proposed the right structure.</p>
 <p>In that simulation, F scored 0.670 and D scored 0.127. On the private leaderboard, F scored 0.397 and D scored 0.464. The simulation rewarded big shifts toward the generator. It never measured the cost when a shift pushed a correct database answer down the list. We trusted a simulation that we hadn&#39;t checked against real data.</p>

@@ -97,12 +97,12 @@ The private scores show what we couldn't see. This chart has 113 of our submissi
 <figure>
   <picture>
     <source media="(max-width: 640px)" srcset="/blog/images/casmi-public-vs-private-mobile.svg">
-    <img src="/blog/images/casmi-public-vs-private.svg" alt="Scatter plot of public score against private score for 113 of our CASMI 2026 submissions. Our clean pipeline, 81 green dots, sits just under the dashed line where private equals public, with a median drop of 0.04. Submissions built on public notebooks, 23 amber dots, sit far below it, with a median drop of 0.12. The unmodified public notebook scored 0.509 public and 0.362 private. Our final pick scored 0.526 public and 0.465 private and placed 4th." loading="lazy">
+    <img src="/blog/images/casmi-public-vs-private.svg" alt="Scatter plot of public score against private score for 113 of our CASMI 2026 submissions. Our clean pipeline, 81 green dots, sits just under the dashed line where private equals public, with a median drop of 0.04. Submissions built on public notebooks, 23 amber dots, sit far below it, with a median drop of 0.12. A diamond marks the public notebook with 410 copies at the end of the competition, which we never submitted. It scored 0.532 public and 0.370 private. Our final pick scored 0.526 public and 0.465 private and placed 4th." loading="lazy">
   </picture>
-  <figcaption>Each dot is one submission from our team. The median submission built on a public notebook lost 0.12 from its public score. The median clean pipeline submission lost 0.04.</figcaption>
+  <figcaption>Each dot is one submission from our team. The diamond is the public notebook with 410 copies, from the end of the competition. We never submitted it. The median submission built on a public notebook lost 0.12 from its public score. The median clean pipeline submission lost 0.04.</figcaption>
 </figure>
 
-The unmodified public notebook scored 0.509 on the public leaderboard and 0.362 on the private one. Our version of it, at 0.515, scored 0.366. In that same week, the clean pipeline scored in the low 0.40s publicly, and some of those submissions scored 0.40 privately. On the private leaderboard, we were already ahead.
+The unmodified public notebook scored 0.509 on the public leaderboard and 0.362 on the private one. Our version of it, at 0.515, scored 0.366. In that same week, the clean pipeline scored in the low 0.40s publicly, and some of those submissions scored 0.40 privately. On the private leaderboard, we were already ahead. By the close, the notebook with 410 copies scored 0.532 publicly and 0.370 privately. That's below all six of our final candidates.
 
 ## The last day
 
@@ -157,7 +157,7 @@ We weren't the only team that moved. Of the 24 teams that won gold, 13 had no me
   <figcaption>Each dot is one of the 24 gold teams, placed at its rank on the public leaderboard. The zones are the public medal zones.</figcaption>
 </figure>
 
-Public notebook scores fell too. The notebook with 410 copies scored 0.532 on the public leaderboard and 0.370 on the private one. Of the 1,677 teams at exactly 0.531 or 0.532, 3 won gold.
+Public notebook scores fell too. Of the 1,677 teams at exactly 0.531 or 0.532, 3 won gold.
 
 ## What the private scores showed
 
